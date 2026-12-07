@@ -1,11 +1,13 @@
 const myProjects = [
-  { title: "Project One", category: "sim", description: "Description", link: "#" },
-  { title: "Project Two", category: "sim", description: "Description", link: "#" },
-  { title: "Project Three", category: "web", description: "Description", link: "#" },
-  { title: "Project Four", category: "tool", description: "Description", link: "#" },
-  { title: "Project Five", category: "tool", description: "Description", link: "#" },
-  { title: "Project Six", category: "game", description: "Description", link: "#" },
-  { title: "Project Seven", category: "game", description: "Description", link: "#" },
+  { title: "Zeta Avionics", category: "sim", description: "Spacecraft interface for Z-01, with a voice-controlled, hard-coded assistant named Zeta. Contains 5 main subsystems: Propulsion, Navigation, Communications, Life Support, and Power, alongside 4 more for the spacecraft view, missions, diagnostics, and the Zeta assistant.", link: "#" },
+  { title: "Electric Vehicle Simulator", category: "sim", description: "A Qt Quick dashboard prototype for an electric vehicle. It combines a live vehicle-state simulation with navigation, a 3D car view, and a music player. There is an old version, 1.0, and an upcoming 2.0 version, with updates to the dashboard and physics.", link: "#" },
+  { title: "M2 Architecture", category: "web", description: "A website for a modern architecture firm, containing a calculator for checking an estimated price of the home you want to build, and a working portal with RBAS for an admin, site engineer, and client. The admin makes the accounts, and after login, you are able to see the real-time development of your home.", link: "#" },
+  { title: "YKC Pogramming Club Website", category: "web", description: "A website for the YKC programming club, which was worked on by x members. I wrote the documentation, added the framework code, and the code for the form, alongside helping the members with the technical issues they faced.", link: "#" },
+  { title: "Bash Shell", category: "tool", description: "A bash shell coded in C++ for a CodeCrafters project.", link: "#" },
+  { title: "Redis", category: "tool", description: "Redis, coded in C++ for a CodeCrafters project.", link: "#" },
+  { title: "Kingdom Run", category: "game", description: "A 2D platformer made in Godot.", link: "#" },
+  { title: "Pong", category: "game", description: "A remake of the well-known pong game, made in unity.", link: "#" },
+  { title: "The Odin Project Solutions", category: "learn", description: "The solutions to The Odin Project's foundationals course.", link: "#" },
 ];
 
 const grid = document.querySelector('.projects-grid');
